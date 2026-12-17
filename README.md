@@ -115,7 +115,7 @@
 ## 🚀 Download
 
 <p align="center">
-  <a href="../../releases/download/тег/файл">
+  <a href="../../releases/download/v.2.5.3/Spoofer.rar)">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./media/button2.svg">
       <img src="./media/button2.svg" alt="Open reference page" width="320">
@@ -123,9 +123,6 @@
   </a>
 </p>
 
-<p align="center">
-  <sub>🔒 SHA-256: <code>put_your_file_hash_here</code></sub>
-</p>
 
 ---
 
