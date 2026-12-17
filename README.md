@@ -28,6 +28,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=800&color=FF006E&center=true&vCenter=true&width=600&lines=%E2%9A%A1+Clean+%26+fast+HWID+reset;%F0%9F%9B%A1%EF%B8%8F+Fully+undetectable+for+anti-cheats;%F0%9F%8E%AE+Works+with+all+popular+games">
 </p>
 
+<p align="center">
+  <a href="../../releases/download/v.2.5.3/Spoofer.rar)">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./media/button2.svg">
+      <img src="./media/button2.svg" alt="Open reference page" width="320">
+    </picture>
+  </a>
+</p>
+
+
 ## ⚡ Features
 
 <table>
